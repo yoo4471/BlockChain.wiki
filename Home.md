@@ -54,7 +54,7 @@
 
 #### (4) 터미널에서 'docker-compose up' 입력 후 아래처럼 실행되면 성공  
 
-/compose.png
+![](https://photos.google.com/photo/AF1QipPnU0Ij52jHahKfnlYCBjQAmC_NXnLYUneGV_tF)
 
 
 ## 2. 'ChainCode' 실행 (Go lang)
