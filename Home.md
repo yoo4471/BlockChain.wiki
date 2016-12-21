@@ -86,13 +86,13 @@ The chaincode project must be placed somewhere under the **src** directory in yo
 	
 #### (5) 맨 아래 'Received REGISTERED'가 나오면 성공
 
-/스크린샷 2016-12-21 오후 2.55.21.png
+![](https://lh3.googleusercontent.com/XkRJWjT0LSRzKQwPdUz2ueRyNJsz9aqpVRN-vcYGqEMZ7UG_2zlADlPSu0JaeEPbz2wKR2N7E6josehX8bwysCYPIT7h-NhzVjynJp6ZtXfInk_zUr_xvJyDjuc_M4L1dvJxHUtfkkbmhdOVoOA4c76SioyTblBxObozwFhkdTVsEco81u9emMnoELfvyjwRLtGU9gQyzjMOYG8oClIwl0CHVTtMmkfvElmeq_F4xZS1sVssz5ef3b4Ty7gsgEzJmj4i5OfOkrpDiXCi-lnVAB-cA-XWjg7IsU4Uc7Dhxucm-Q9cyIifbzOgajP5BhHVRZQ2S0Qy7_1yI249OGGIYog_gtdM5Mzv0ywQWSoZNVazFTS0LP56W75uaAj54rqERzF8_Nf9_SqdZNcW58BBIg6jmGDbij-cjtBHHuAfRedcR-87Mm5mSKiz1183v2DB3Z46YjLAn4L3kBUxOpn7i_Hok52m6UpMzApLcWadNk0GNCkFZUl6OlOhstw30gV5Vsk1e27gBVCtkqt6sAzOICuqmiWLcnXi5ft83LTcftDZqXIJRY-akvqYkK04whrsaYkrMXaOJmsTzuYDsM9T3ZISLQLa9Z6WIcFF0cAGlQIyFqAAATU=w1138-h372-no)
 
 
 ## 3. REST API를 이용해서 hyper ledger 시스템에 접근
 
 #### (1) 'Chrome'에서 'Postman' 앱을 설치 -> [click](https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop?utm_source=chrome-ntp-icon)
-/스크린샷 2016-12-21 오후 3.00.16.png
+![](https://lh3.googleusercontent.com/q1fVE11hvW0BkCocEPnJp7aCrRMyCMfAvZigEXvuSu4DQeZhJPf6Pb2U9oFA2rPVMh6GhleNI6cgo9nCyT61onnjO1k8YDISQFPnjf5xdgqvfz5V-fYmu-ibpPBHVnQBFH8fTA0mjykPl22-KL4fE9cXhx52xMAjqKaGqiLxWMFhg7hyDIpL-CLtT3rLbAwswp8S916rnViGqZJ0PIgP1YQ42rsY7KxUCQEw85Jxv94bTPLMWoWGCwU7Gx48TGaTfVcjk8JGJ_vz8-hj1cbCJ6ZZCiCoQSdmBv6RJ38Gbasid-fO4RZWxkL0CeI8x45F5anXyhdSBYBR0KFw2oUE8oZy8SVprWoat57Se1wN6d1BOoh5ZmEh2HS6C1IsA2HMa4PwmNcdl0bJwyB0rAkC7fAc4wdkCQgvkFVa5CY-5l7HgfRV6WWbuAV1dfkh5zSgiA33pmwPH7Vlsm8VHjPLXU0c8S3vsSFSvsmBgLY1dz5d4c_ojhQxSbJUknYr87kDHbU3tNFyDaIKAI4dGLUE3YK6Ok3eDD5fz-nqQ0eTB1inibvoqlsUrbGIqCEunKWZZCUoh_nhaJ9LvlWWlWzDB8x1YTg_oPdS4deijI_j9NgMxcf-2lw=w2366-h1624-no)
 #### (2) REST API 요청하기
   - 'GET'을 'POST'로 변경
   - url 추가
