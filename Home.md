@@ -54,7 +54,7 @@
 
 #### (4) 터미널에서 'docker-compose up' 입력 후 아래처럼 실행되면 성공  
 
-![](https://photos.google.com/photo/AF1QipPnU0Ij52jHahKfnlYCBjQAmC_NXnLYUneGV_tF)
+![](https://lh3.googleusercontent.com/0DCWqpQY6EN5ZuXMqWQk7BBRxX9UBCuprQje2q4abXFpx3zL5RMMbdDAIOfGkmZZer5GhvJsXinfs6NwKN988enWd_WlJr-QHuT2BtY7oF_-PpClk2m-VWhzZAIL0F8gVAE30wiXhVeRuhhAjh8zhoVXyYWsWJPMsT66Ut6j2OPPTj-DxonIgdEJkv4U5kHM34Jdj-V98c2sNa6yoExWSsl4MsJ9Iu6tu-ssZzYJADORrUlz4rOXxzDlOyp7QqM0_NAdF3cSdtMzzryv6vCxO0dcVHKJNuWEpIwR-ydDuYVyTgp6XqVLTlaaXlByaEc8d0U_oTk7jk9kll57JYZv3a702l0LdUxbVCYC7HG1WCZ0obt3hgqO_hHnEaQJ2AZdB-5NlxUa_Uu27nXJYi3PFXVlpX5Vp09wY78uWa0DEAf21nmOxUnaoTrNXYfUjuiCZCEA7ZReOB5_kkuNOmoCn1hOF6Fun_czfJYdvJv5X2p1Ftc3HBoyjOhtft_kDNiTOLigOAoCT-KyqOVUQLDSLiVZoXmmQZVJrgR3qgzan-3Ji4k8Mh4TLgv3hRs3x1PG3Io3lZ6wEwnxOI4P05Pp3gJUts99CF0_3pQkv8vsPS2tYxA=w2086-h1186-no)
 
 
 ## 2. 'ChainCode' 실행 (Go lang)
