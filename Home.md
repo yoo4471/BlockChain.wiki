@@ -63,6 +63,8 @@
 > - Window에서는 명령어가 조금 다를 수 있음.
 	 
 #### (1) download the sample chaincode  
+>'curl'에서 에러 생기면 [click](http://tyboss.tistory.com/entry/Windows-윈도우에서-curl-설치-및-사용법)  
+
 The chaincode project must be placed somewhere under the **src** directory in your local **$GOPATH** as shown below.
 	
 	mkdir -p $GOPATH/src/github.com/chaincode_example02/
